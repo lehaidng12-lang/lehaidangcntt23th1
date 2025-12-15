@@ -1,0 +1,208 @@
+html
+{
+    max-width: 100%;
+}
+
+body
+{
+    background-color:white;
+    font-family: sans-serif;
+    width : 100%;
+    margin:  auto;
+}
+
+.tong
+{
+    border: 2px;
+    border-radius: 40px;
+}
+
+.banner
+{   
+    position:sticky;
+    top:0px;
+    left:0px;
+    background-color: white;
+    width:100%;
+    height: 125px;
+    padding: 5px;
+    margin: 0px 0px 0px 0px;
+}
+
+#logo
+{   
+    padding: 10px;
+    float: left;
+    width: 150px;
+    height: 100px;
+}
+
+#logo img
+{
+    margin: auto;
+    width: 140px;
+    height: 98px;
+    border: 50%;
+    padding-right: 10%;
+
+}
+
+#congcu
+{
+    
+    display: block;
+    margin: auto;
+    padding: 10px;
+    height: 100px;
+}
+
+#congcu a
+{
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px 30px ;
+    margin: 10px 50px;
+    font-weight: bold;
+    margin: 20px 20px 20px 20px;
+    display: block ;
+    text-align: center; 
+    background-color: whitesmoke;
+    float: left;
+    text-decoration: none; 
+    color: #000;
+}
+
+#congcu a:hover
+{
+    background-color:gray;
+    color: black;
+}
+
+
+.cotchinh
+{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 40px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+    margin:0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    text-align: center ;
+    background-color: white;
+    width:2000px
+    
+}
+
+.cotchinh img
+{
+    text-align: center ;
+    margin:20px 0px 0px 0px;
+    width:800px;
+    height: 600px;
+    padding:20px;
+}
+
+.cotchinh p
+{
+    text-align: center ;
+    margin: 10px 250px 20px 250px;
+    padding:0px 10px 10px 15px;
+    width:150px;
+}
+
+#trai
+{
+    width: 350px;
+    height: auto;
+    display: block;
+    margin: 0px 10px 30px 10px ;
+    padding: 0px 0px 0px 0px;
+}
+
+#phai
+{
+    padding: auto;
+    width: 350px;
+    height: 400px;
+    display: block;
+    margin: 0px 180px 0px 50px;;
+}
+
+#trai img
+{
+    object-fit: contain;
+    margin: auto;
+}
+
+#phai img
+{
+    object-fit: contain;
+    padding:auto;
+    margin: 0px 0px 0px 0px;
+}
+
+#phai  p
+{
+    font-weight: bold
+}
+
+#trai  p
+{
+    font-weight: bold
+}
+
+#bang
+{
+    position:fixed;
+    font-weight: bold;
+    background-color: bisque;
+    border-radius: 20px;
+    margin: 0px 1000px 0px 1050px;
+    padding:10px 10px 10px 40px;
+    border:2px solid black;
+    width:125px;
+}
+
+.lienhe
+{
+    background-color: rgb(219, 219, 219);
+    display: flex;
+    justify-content: space-between;
+    margin:0px auto;
+    width : 100%;
+}
+ 
+hr
+{
+    width : 100%;
+}
+    
+#p
+{
+    margin:20px 0px 0px 0px;
+    width:800px;
+    padding:20px;
+    text-align: left;
+    margin-left: 10px;
+    color: rgb(0, 137, 216);
+}
+
+.lienhe h3
+{
+    color: red;
+    margin:20px 0px 0px 0px;
+    width:800px;
+    padding:20px;
+    text-align: left;
+    margin-left: 10px;
+}
+
+.lienhe p a
+{
+    color:rgb(0, 137, 216);
+    text-decoration: none;
+}
+

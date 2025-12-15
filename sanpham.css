@@ -1,6 +1,7 @@
 html
 {
-    max-width: 100%;
+        max-width: 100%;
+    width:2000px;
 }
 
 body
@@ -111,7 +112,8 @@ body
     width: 350px;
     height: auto;
     display: block;
-    margin-right:100px;
+    margin:0px 0px 0px 0px ;
+    padding:0px 0px 0px 300px;
 }
 
 #phai
@@ -120,7 +122,7 @@ body
     height: auto;
     display: block;
     margin: 0px 50px 20px 50px;
-    padding: 0px 10px 20px 10px
+    padding: 0px 300px 0px 00px
 }
 
 #trai img
